@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <style>
+        body {
+            background-image: url('https://wallpaperaccess.com/full/159160.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat; 
+            min-height: 100vh;
+            margin: 0;
+        }
+        .form {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 249, 250, 0.8) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        .form .btn {
+            background-color: #2a2944;
+        }
+    </style>
+</head>
+<body> 
+
+    <form action="functions/auth.php?action=login" method="post" class="w-25 rounded container-md position-absolute top-50 start-50 translate-middle border border-success p-2 mb-2 border-opacity-25 form" >
+        <div class="mb-4">
+            <h3 class="fw-bold text-center"> User's Login</h3>
+        </div>
+        <br>
+        <!-- Username input -->
+        <div data-mdb-input-init class="form-outline mb-4">
+            <label class="form-label" for="username">Username</label>
+            <input name="data[username]" type="username" id="username" class="form-control" />
+        </div>
+
+        <!-- Password input -->
+        <div data-mdb-input-init class="form-outline mb-4">
+            <label class="form-label" for="password">Password</label>
+            <input name="data[password]" type="password" id="password" class="form-control" />
+        </div>
+
+        <!-- 2 column grid layout for inline styling -->
+        <div class="row mb-4">
+            <div class="col d-flex justify-content-center">
+            <!-- Checkbox -->
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="checkbox" checked />
+                <label class="form-check-label" for="rememberMe"> Remember me </label>
+            </div>
+            </div>
+        </div>
+        <!-- Submit button -->
+        <button  type="submit" data-mdb-button-init data-mdb-ripple-init class="btn btn-secondary w-100">Sign in</button>
+
+        <!-- Register button -->
+        <div class="text-center">
+            <p>Not a member? <a href="index2.html">Register</a></p>
+        </div>
+  
+    </form>
+
+    <script src="js/bootstrap.js"></script>
+</body>
+</html>

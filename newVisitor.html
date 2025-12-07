@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Visitor</title>
+    <style>
+         body {
+            background-image: url('https://wallpaperaccess.com/full/159160.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .liquid-white-form {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 249, 250, 0.8) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        .liquid-white-form .btn {
+            background-color: #2a2944;
+        }
+    </style>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="https://kit.fontawesome.com/3eeba9637e.js" crossorigin="anonymous"></script>
+</head>
+<body>
+     <form action="functions/visitors.php" method="post" class="w-50 rounded container-md position-absolute top-50 start-50 translate-middle border border-success p-2 mb-2 border-opacity-25 row liquid-white-form py-4">
+        <div class="mb-4">
+            <a href="dashboard.php" ><i class="fa-solid fa-arrow-left text-secondary fs-4 "></i></a>
+            <h3 class="fw-bold text-center">Add Visitor</h3>
+        </div>
+        <hr>
+        <div class="input-group mb-4">
+            <span class="input-group-text">Full Name</span>
+            <input type="text" placeholder="First" aria-label="First name" name="visitor[first_name]" class="form-control">
+            <input type="text" placeholder="Middle" aria-label="Middle name" name="visitor[middle_name]" class="form-control">
+            <input type="text" placeholder="Last" aria-label="Last name" name="visitor[last_name]" class="form-control">
+        </div>
+
+        <div data-mdb-input-init class="form-outline w-50 mb-4">
+            <label class="form-label" for="contact">Contact</label>
+            <input type="text" id="contact" name="visitor[contact]" class="form-control" />
+        </div> 
+
+        <div data-mdb-input-init class="form-outline w-50 mb-4">
+            <label class="form-label" for="address">Address</label>
+            
+             <div class="input-group">
+                <input type="text" id="address" name="visitor[address]" class="form-control" />
+                <select class="form-select" name="visitor[location_type]" aria-label="Default select example" style="max-width: 100px;">
+                    <option disabled selected>Select</option>
+                    <option value="School">School</option>
+                    <option value="Office">Office</option>
+                </select>
+            </div>
+        </div>
+
+        <div data-mdb-input-init class="form-outline mb-4">
+            <label class="form-label" for="Purpose">Purpose</label>
+            <select class="form-select" name="visitor[purpose]" aria-label="Default select example">
+                <option disabled selected>Select</option>
+                <option value="Attendance">Attendance</option>
+                <option value="Exam">Exam</option>
+                <option value="Inquiry">Inquiry</option>
+                <option value="Others">Others</option>
+            </select>
+        </div>
+
+
+        <!-- Submit button-->
+        
+        <button  type="submit" data-mdb-button-init data-mdb-ripple-init class="btn btn-secondary w-100">Add</button>
+
+    </form>
+
+    
+    <script src="js/bootstrap.js"></script>
+</body>
+</html>
