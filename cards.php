@@ -14,7 +14,8 @@
   
   
 ?>
-<div class="h-25 w-50"><canvas id="count"></canvas></div>
+<div class=" w-75"><canvas id="count"></canvas></div>
+
 
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -26,15 +27,23 @@
   const values = <?=json_encode($values)?>;
 
   new Chart(canvas, {
-    type: 'doughnut',
+    type: 'bar',          // change to bar chart
     data: {
       labels: labels,
       datasets: [{
-        label: labels,
+        label: 'Counts',
         data: values,
         backgroundColor: ['pink', 'red', 'yellow', 'green', 'blue'],
-        hoverOffset: 25
       }]
+    },
+    options: {
+      indexAxis: 'y',     // makes the bars horizontal
+      responsive: true,
+      plugins: {
+        legend: {
+          position: 'top',
+        },
+      }
     }
   })
 </script>

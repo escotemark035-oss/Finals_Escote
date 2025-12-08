@@ -3,7 +3,7 @@
 const HOST = 'localhost'; //Server's IP or localhost
 const USER = 'root'; //DB User ex root
 const PWD = '';
-const DBNAME ='endonela_final_db';
+const DBNAME ='manganti_finalsdb';
 
 function Connect(){
     $conn = new mysqli(HOST, USER, PWD,DBNAME);
@@ -33,8 +33,7 @@ function CreateUser($data){
              password_hash,
              first_name,
              middle_name,
-             last_name,
-             contact
+             last_name
             
         )
         VALUES
@@ -44,8 +43,7 @@ function CreateUser($data){
             '$password_hash',
             '$first_name',
             '$middle_name',
-            '$last_name',
-            '$contact'
+            '$last_name'
         )
     ";
 
@@ -96,9 +94,9 @@ function addVisitor($data) {
 
     $query = "INSERT INTO `visitors`
         (
-            vis_fName,
-            vis_lName,
-            vis_mName,
+            vis_fname,
+            vis_lname,
+            vis_mname,
             vis_contact,
             vis_address,
             location_type,
